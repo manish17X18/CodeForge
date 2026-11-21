@@ -4,7 +4,10 @@ const database=require('./database/database')
 const router=require('./routes/route')
 const cookie=require('cookie-parser')
 const cors=require('cors')
-app.use(cors('http://localhost:5173'));
+app.use(cors({
+    origin:'https://codeforge-topaz-nu.vercel.app/',
+    credentials:true
+}));
 app.use(express.json());
 app.use(cookie())
 require('dotenv').config();
