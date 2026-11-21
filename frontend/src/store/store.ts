@@ -1,9 +1,11 @@
 import { configureStore } from "@reduxjs/toolkit";
 import authSlice from '../slices/Auth'
+import runCodeSlice from'../slices/runCode'
 
 export const store=configureStore({
     reducer:{
-        auth:authSlice
+        auth:authSlice,
+        run:runCodeSlice
     }
 })
 
