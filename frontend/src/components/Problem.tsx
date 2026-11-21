@@ -1,6 +1,4 @@
-import { useSelector } from 'react-redux';
 import { useLocation, Navigate } from 'react-router-dom'
-import type { RootState } from '../store/store';
 import PlayGround from './PlayGround';
 
 type Question = {
@@ -20,8 +18,6 @@ type Question = {
 
 
 const Problem = () => {
-  const { user,token } = useSelector((state: RootState) => state.auth)
-  const isAuthenticated=!!user && !!token;
   const location = useLocation();
   const problemInfo: Question = location.state.state.problemInfo
   if (!problemInfo) {
