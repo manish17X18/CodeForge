@@ -36,7 +36,7 @@ const Navbar = () => {
         isRunning: true
       }))
       // console.log("Running the code");
-      const response = await axios.post('http://localhost:5000/api/v1/user/run', { code: data?.code });
+      const response = await axios.post('https://mini-leetcode-91v0.onrender.com/api/v1/user/run', { code: data?.code });
       // console.log("Code ran: ",response.data);
       dispatch(getResult({
         isRunning: false
