@@ -29,7 +29,6 @@ function App() {
           )
         }
         <Route path='/problem/:title' element={<Problem/>}/>
-        
         <Route element={<ProtectedRoute/>}>
           <Route path='/home/:username' element={<Homepage/>}/>
         </Route>
