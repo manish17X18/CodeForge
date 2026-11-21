@@ -61,6 +61,9 @@ const SignUp = () => {
             <p className="mt-2 text-sm text-richblack-300">
               Join Code<span className="text-violet-500">Forge</span> and start solving.
             </p>
+            <p className="text-md text-green-500 animate-pulse mt-4">
+              Enter a valid email address
+            </p>
           </div>
 
           <form onSubmit={handleSubmit(dataSubmit)} className="space-y-5">
