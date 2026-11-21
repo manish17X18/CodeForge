@@ -5,7 +5,7 @@ const router=require('./routes/route')
 const cookie=require('cookie-parser')
 const cors=require('cors')
 app.use(cors({
-    origin:'https://mini-leetcode.vercel.app',
+    origin:'https://codeforge-hub.vercel.app/home',
     credentials:true
 }));
 app.use(express.json());
