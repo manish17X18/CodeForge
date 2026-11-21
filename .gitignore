@@ -14,3 +14,8 @@ out/
 .next/
 .nuxt/
 coverage/
+
+backend/data/
+frontend/public/
+frontend/src/assets/
+Judge0/
