@@ -1,11 +1,10 @@
-import React, { useState } from 'react'
-import { useSelector, useDispatch } from 'react-redux'
+import  { useState } from 'react'
+import { useDispatch } from 'react-redux'
 import { useForm } from 'react-hook-form'
 import { FaEye } from "react-icons/fa";
 import { FaEyeSlash } from "react-icons/fa";
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom'
-import type { RootState } from '../../store/store'
 import { login } from '../../slices/Auth'
 import toast from 'react-hot-toast';
 
@@ -15,14 +14,8 @@ type loginData = {
   password: string
 }
 
-type reduxData = {
-  email: string,
-  token: string,
-}
 
 const Login = () => {
-  const { user,token } = useSelector((state: RootState) => state.auth)
-  const isAuthenticated=!!user && !!token;
   const dispatch = useDispatch();
   const navigate = useNavigate();
   const [showPassword, setShowPassword] = useState(false)
