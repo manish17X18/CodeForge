@@ -5,7 +5,7 @@ const router=require('./routes/route')
 const cookie=require('cookie-parser')
 const cors=require('cors')
 app.use(cors({
-    origin:'https://codeforge-hub.vercel.app/home',
+    origin:'https://codeforge-hub.vercel.app',
     credentials:true
 }));
 app.use(express.json());
