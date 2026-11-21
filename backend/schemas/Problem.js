@@ -18,16 +18,25 @@ const ProblemSchema=new moongose.Schema({
         type:String,
         required:true
     },
-    testCases:[{
-        type:String
-    }],
+    testCases:[
+        {
+            input:{
+                type:String,
+                required:true
+            },
+            expectedOutput: {
+                type: String,
+                required: true
+            }
+        }
+    ],
     difficuilty:{
         type:String,
         enum:["easy","medium","hard"]
     },
     tags:[{
         type:String,
-        required:true
+        required:true,
     }],
     solution:{
         type:String,
