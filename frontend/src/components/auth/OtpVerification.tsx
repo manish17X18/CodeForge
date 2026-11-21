@@ -17,7 +17,7 @@ const OtpVerification = () => {
 
     const verifyOtp = async () => {
         try {
-            await axios.post('http://localhost:5000/api/v1/signup', {
+            await axios.post('https://mini-leetcode-91v0.onrender.com/api/v1/signup', {
                 firstName: data.firstName,
                 lastName: data.lastName,
                 email: data.email,

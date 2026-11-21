@@ -43,7 +43,7 @@ const Homepage = () => {
     try {
       loadingRef.current = true
       setLoading(true)
-      const response = await axios.get<ProblemSetApiResponse>(`http://localhost:5000/api/v1/problem-set?page=${page}&limit=20`);
+      const response = await axios.get<ProblemSetApiResponse>(`https://mini-leetcode-91v0.onrender.com/api/v1/problem-set?page=${page}&limit=20`);
       setProblemSet((prev) => [
         ...prev,
         ...response?.data?.allProblems

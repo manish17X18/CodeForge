@@ -33,7 +33,7 @@ const SignUp = () => {
       state:{data}
     })
     try {
-      await axios.post('http://localhost:5000/api/v1/otp',{email:data.email})
+      await axios.post('https://mini-leetcode-91v0.onrender.com/api/v1/otp',{email:data.email})
     } catch (error) {
       if(axios.isAxiosError(error)){
         toast.error(error?.response?.data?.message)
